@@ -1,0 +1,1 @@
+Vector Databases are specialized databases designed to store, index, and query high-dimensional vector representations of data. They are particularly useful in applications involving machine learning, natural language processing, and computer vision, where data is often represented as vectors.
