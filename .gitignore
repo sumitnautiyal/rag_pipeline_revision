@@ -25,3 +25,13 @@ logs/
 
 # Environment variables
 .env
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# Generated artifacts (rebuild with: python -m rag_pipeline ingest)
+artifacts/
+
+# Eval output snapshots (one representative result is force-committed)
+eval/results/
