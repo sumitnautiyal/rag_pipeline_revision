@@ -1,0 +1,72 @@
+{
+  "pairs": [
+    {
+      "question": "What model architecture does the Attention Is All You Need paper propose?",
+      "expected_source": "pdfs/attention_is_all_you_need.pdf",
+      "expected_page": 1,
+      "expected_answer": "The Transformer"
+    },
+    {
+      "question": "What BLEU score does the model achieve on the WMT 2014 English-to-German translation task?",
+      "expected_source": "pdfs/attention_is_all_you_need.pdf",
+      "expected_page": 1,
+      "expected_answer": "28.4 BLEU"
+    },
+    {
+      "question": "What hardware was used to train the Transformer models?",
+      "expected_source": "pdfs/attention_is_all_you_need.pdf",
+      "expected_page": 7,
+      "expected_answer": "One machine with 8 NVIDIA P100 GPUs"
+    },
+    {
+      "question": "How long did training take for the big Transformer model?",
+      "expected_source": "pdfs/attention_is_all_you_need.pdf",
+      "expected_page": 8,
+      "expected_answer": "3.5 days"
+    },
+    {
+      "question": "What are the names of the three models in the Claude 3 family?",
+      "expected_source": "pdfs/Model_Card_Claude_3.pdf",
+      "expected_page": 1,
+      "expected_answer": "Opus, Sonnet, Haiku"
+    },
+    {
+      "question": "What is the training data cutoff for the Claude 3 models?",
+      "expected_source": "pdfs/Model_Card_Claude_3.pdf",
+      "expected_page": 3,
+      "expected_answer": "August 2023"
+    },
+    {
+      "question": "What context window size do Claude 3 models support in production?",
+      "expected_source": "pdfs/Model_Card_Claude_3.pdf",
+      "expected_page": 20,
+      "expected_answer": "200K tokens"
+    },
+    {
+      "question": "What average recall did Claude maintain at 200k context length in the needle-in-a-haystack evaluation?",
+      "expected_source": "pdfs/Model_Card_Claude_3.pdf",
+      "expected_page": 22,
+      "expected_answer": "98.3 percent"
+    },
+    {
+      "question": "What is LangChain?",
+      "expected_source": "text_files/langchain_intro.txt",
+      "expected_page": 1,
+      "expected_answer": "A framework for building agents and LLM-powered applications"
+    },
+    {
+      "question": "What are vector databases designed to store?",
+      "expected_source": "text_files/vector_databases.txt",
+      "expected_page": 1,
+      "expected_answer": "High-dimensional vector representations of data"
+    }
+  ],
+  "distractors": [
+    {
+      "question": "What is the weather like in Reykjavik today?"
+    },
+    {
+      "question": "Who won the 1998 FIFA World Cup final?"
+    }
+  ]
+}
