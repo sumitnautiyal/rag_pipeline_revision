@@ -1,0 +1,22 @@
+# Optional pgvector backend for the RAG pipeline (RAG_STORE=pgvector).
+# Usage: docker compose up -d && RAG_STORE=pgvector uv run python -m rag_pipeline ingest
+services:
+  pgvector:
+    image: pgvector/pgvector:pg16
+    container_name: rag-pgvector
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag
+      POSTGRES_DB: rag
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag -d rag"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:
